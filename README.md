@@ -26,13 +26,13 @@
 
 # 🚀 About Me
 
-
 💻 Full Stack Developer (Web & Mobile Apps)  
 🛒 E-commerce & ERP Systems Developer  
 🌐 IT & Networking Enthusiast  
 🖥 Works on Windows, Linux, and Mac  
 🎯 Always learning new technologies and tools
 🛠️ Skills & Technologies'''md
+
 
 ## 🚀 Programming Languages
 <div align="center">
@@ -68,7 +68,7 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=linux" width="55"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2021.svg" width="55"/>
-  <img src="https://skillicons.dev/icons?i=macos" width="55"/>
+  <img src="https://skillicons.dev/icons?i=windows" width="55"/>
 </div>
 
 ## ⚙️ Frameworks & Libraries
@@ -96,11 +96,7 @@
   <img src="https://skillicons.dev/icons?i=nginx" width="55"/>
 </div>
 
-## 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azer-max&show_icons=true&theme=tokyonight&count_private=true" width="49%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azer-max&layout=compact&theme=tokyonight" width="49%">
-</div>
+
 
 ## 🔥 Streak & Activity
 <div align="center">
