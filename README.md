@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Azer Elsaid Aziz Hana 👋
 
-<!--
-**azer-max/azer-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Full Stack Developer building **web and mobile apps**, **E-commerce stores**, **ERP systems**, and working with **IT & networking** solutions. I love creating projects that make life easier and businesses more efficient.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills & Expertise
+- **Full Stack Development:** Web & Mobile Apps  
+- **E-commerce:** Online stores & Payment systems  
+- **ERP Systems & IT Solutions**  
+- Networking & Infrastructure  
+- Writing code in multiple languages and frameworks  
+
+---
+
+## 📂 Featured Projects
+- **[Library ERP System](https://github.com/your-username/library-erp)** – Manage books, users, and transactions efficiently.  
+- **[AIO (All-in-One Store)](https://github.com/your-username/aio-store)** – Complete e-commerce solution for online shops.  
+- **[Fawry System](https://github.com/your-username/fawry-system)** – Payment system integration for businesses.  
+
+---
+
+## 🌐 Connect with Me
+- GitHub: [github.com/your-username](https://github.com/your-username)  
+- LinkedIn: [Your LinkedIn URL]  
+- Email: [your.email@example.com]  
+
+---
+
+## 📊 GitHub Stats
+![Azer's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical)
